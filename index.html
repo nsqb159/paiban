@@ -18,8 +18,8 @@
 <div class="paging"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
 <p class="note">点击员工卡片展开整月排班。日期为班次开始日，结束时间早于开始时间表示次日下班。空白日期显示“未排班”，不代表休息。</p>
 <footer>本页面为自动同步的排班快照，以最近同步结果为准；临时调整请联系班长。仅提供排班查询。</footer></main>
-<script id="schedule-source" type="application/json">{"provider":"supabase","url":"https://ozfrbqxgkrfcsokplhob.supabase.co","publishableKey":"sb_publishable_z8iRlPuk7DDVpjsf7p5kTQ_W1adHZ-4","asset":"schedule-realtime-9d1bc619580f8f74.js"}</script>
-<script id="schedule-data" type="application/json">{"version":1,"months":["2000-01","2000-02"],"people":[],"generatedAt":null}</script><script src="schedule-realtime-9d1bc619580f8f74.js"></script><script>
+<script id="schedule-source" type="application/json">{"provider":"supabase","url":"https://ozfrbqxgkrfcsokplhob.supabase.co","publishableKey":"sb_publishable_z8iRlPuk7DDVpjsf7p5kTQ_W1adHZ-4","asset":"schedule-realtime-60caa5981fa5dccf.js"}</script>
+<script id="schedule-data" type="application/json">{"version":1,"months":["2000-01","2000-02"],"people":[],"generatedAt":null}</script><script src="schedule-realtime-60caa5981fa5dccf.js"></script><script>
 (()=>{'use strict';let currentHash='64037fe959c254a3a97ff4c0a092c4e05e17fed54d242eae3c085bb17580ae78';let data=JSON.parse(document.getElementById('schedule-data').textContent);const $=id=>document.getElementById(id);let page=1;const size=20;let today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 function updateMonths(){const previous=$('month').value;$('month').replaceChildren();for(const m of data.months){const o=el('option',m.replace('-','年')+'月');o.value=m;$('month').append(o)}if(data.months.includes(previous))$('month').value=previous}
